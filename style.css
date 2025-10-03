@@ -1,14 +1,19 @@
 /* Adicionar aqui toda a estilização criada para sua aplicação. */
-body{
+
+body {
     margin: 0;
+    /* padding: 0; */
     font-family: sans-serif;
 }
-/* HEADER INICIAL */
+
+/* HEADER COMEÇO */
+
 .header {
-    background-color: black;
+    background-color: #000000;
     border-bottom: 3px solid #32b9cd;
 }
-.navbar{
+
+.navbar {
     list-style: none;
     display: flex;
     justify-content: space-between;
@@ -17,31 +22,37 @@ body{
     width: 400px;
 }
 
-.header .container{
+.header .container {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 0 15px;
 }
-.navbar a { 
+
+.navbar a {
     color: #e3b062;
     text-decoration: none;
 }
-.agora a{
-    color: white;
-    font-weight: bold;
-}
+
 .titulo {
     color: #32b9cd;
-
 }
-/* banner */
-.banner{
+
+.agora a {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+/* HEADER FIM */
+
+/* BANNER */
+
+.banner {
     background-image: url(../assets/imgs/bg-jelly-fish-para_outras_pags.png);
     background-size: cover;
     height: 400px;
-
 }
+
 .banner .container {
     display: flex;
     margin: 0;
@@ -50,71 +61,76 @@ body{
     justify-content: center;
     align-items: center;
 }
-.banner .container span{
-    font-weight: bold;
 
-}
 .banner .container p {
-    color: white;
+    color: #ffffff;
     width: 150px;
     font-size: 25px;
 }
-/* Banner Fim */
-/* Social Inicio */
-.social{
+
+.banner .container span {
+    font-weight: bold;
+}
+
+/* BANNER FIM */
+
+/*  SOCIAL COMEÇO */
+
+.social {
     height: 400px;
     width: 100%;
     background-color: azure;
 }
-.social .container{
+
+.social .container {
     display: flex;
     justify-content: center;
-    align-self: center;
+    align-items: center;
     width: 100%;
     height: 100%;
 }
+
 .boxes {
     width: 80%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    
 }
-.box{
+
+.box {
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     width: 250px;
-    flex-direction: column;
 }
+
 .box img {
-    height: 50%;
+    height: 40%;
     width: 40%;
 }
 
-.box h4{
+.box h4 {
     color: blueviolet;
 }
-/* Social Fim */
 
-/* Inicial Footer */
+/* SOCIAL FIM */
+
+/* FOOTER INICIO */
+
 .footer {
     background-color: #32b9cd;
-
 }
+
 .footer .container {
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
-    color: white;
-    padding: 10px 0 ;
+    color: #ffffff;
+    flex-direction: column;
+    padding: 10px 0;
 }
-/* Fim Foote */
 
-
-
-
-
- 
+/* FOOTER FIM */
